@@ -1,8 +1,8 @@
 class Vole < Formula
   desc "Record why each piece of software is installed on this Mac"
   homepage "https://github.com/ruslanbes/vole"
-  url "https://github.com/ruslanbes/vole/archive/refs/tags/v0.3.3.tar.gz"
-  sha256 "55f0b8c08169796f75f161f4d4ab661bc7ac0d8591b242874068312a6abcf605"
+  url "https://github.com/ruslanbes/vole/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "9537849b4b1b8e223c982ba399065bf77f62fbdc4ad0e74800cd61d7de5ef4f8"
   license "Apache-2.0"
 
   depends_on :macos
